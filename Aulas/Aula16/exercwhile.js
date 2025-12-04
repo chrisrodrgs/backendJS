@@ -19,3 +19,6 @@ while(i < numeros.length){
     }
     i++; //PARA SAIR DO LAÇO
 }
+
+
+//Não imprime nem o 8 e nem o 12 pois esses valores são após o 0
